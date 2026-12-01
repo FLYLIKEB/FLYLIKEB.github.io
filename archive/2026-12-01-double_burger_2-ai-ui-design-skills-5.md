@@ -3,7 +3,7 @@
 - **작성자**: Leo (@double_burger_2) — "03 ｜ 大厂AI产品 / AI工具、AIGC研究和创业观察", 팔로워 3,860명
 - **작성 시각**: 2026-11-30 18:19 (KST) · 노트(장문) 게시물 · 12초 영상 1개 첨부
 - **출처**: https://x.com/double_burger_2/status/2127331754931634524
-- **관련 링크**: https://github.com/VoltAgent/awesome-design-md · https://github.com/nextlevelbuilder/ui-ux-pro-max-skill · https://github.com/Leonxlnx/taste-skill · https://github.com/pbakaus/impeccable · https://github.com/emilkowalski/skills
+- **관련 링크**: https://github.com/VoltAgent/awesome-design-md · **공식 카탈로그 사이트 https://getdesign.md/** · https://github.com/nextlevelbuilder/ui-ux-pro-max-skill · https://github.com/Leonxlnx/taste-skill · https://github.com/pbakaus/impeccable · https://github.com/emilkowalski/skills
 - **게시물 반응**: 조회 19,761 · 마음 316 · 재게시 39 · 답글 7 · 북마크 385 (2026-12-01 13:30 확인)
 - **확인 시각**: 2026-12-01 13:30~13:50 (KST), 다섯 저장소 모두 `gh api`로 메타데이터·README·트리·데이터 파일을 직접 받아 확인한 내용만 정리
 
@@ -113,8 +113,16 @@
 - **검증한 수량**: `design-md/` 아래 **84개 폴더**, 각 폴더에 **`DESIGN.md` 84개**(전수 카운트 일치) + `README.md`. 원문의 "84개 대기업"은 정확하다.
 - **구성**: README 분류로 AI·LLM 13, 개발도구 7, 백엔드·DB 9, 생산성 SaaS 8, 디자인 툴 6, 핀테크 9, 이커머스 6, 미디어 16, 자동차 7, 레트로 웹 2 = **83개**. 저장소에 있는 84개 중 `design-md/slack` 하나가 README 목록에는 빠져 있다. 폴더명은 `apple`, `linear.app`, `figma`, `notion`, `vercel`, `stripe`, `nike`, `bmw-m`, `dell-1996` 같은 슬러그다.
 - **파일 형식**: 상단에 YAML 토큰 블록(`version`, `colors`, `typography`, `components`…), 이어서 `## Overview`, `## Colors`, `## Typography`, `## Layout`, `## Elevation & Depth`, `## Shapes`, `## Components`, `## Do's and Don'ts`, `## Responsive Behavior`, `## Iteration Guide`, `## Known Gaps` 섹션. Apple 파일은 562줄·37KB로, 색상값은 전부 `#0066cc` 같은 실제 헥스값이고 `{token.refs}` 참조 규칙, 상태(Default/Active)만 문서화하라는 지침, "다크 모드 대응은 분석한 페이지에 없었다" 같은 **미확인 항목의 명시**까지 들어 있다.
-- **설치**: 설치라는 게 없다. 사이트 하나의 `DESIGN.md`를 프로젝트 루트에 복사하고 "이 디자인대로 페이지를 만들어라"라고 하면 끝. Google Stitch에서도 같은 파일을 읽는다.
-- **한계**: ① 실행 코드가 없는 정적 문서 모음이라 검사·자동 수정은 없음. ② 각 폴더 README가 "프리뷰는 getdesign.md로 옮겼다"고 안내하며, 저장소 README가 말하는 `preview.html`·`preview-dark.html`은 **저장소에 실제로 없다**. ③ 사이트의 공개 CSS를 토큰으로 옮긴 것이라 100% 재현은 아님. ④ 저장소 코드 기준 최근 푸시가 2026-10-28로 다섯 곳 중 가장 오래됐다(이슈는 활발).
+- **설치**: 설치라는 게 없다. 사이트 하나의 `DESIGN.md`를 프로젝트 루트에 복사하고 "이 디자인대로 페이지를 만들어라"라고 하면 끝. Google Stitch에서도 같은 파일을 읽는다. (2026-12-01 추가 — 아래 공식 사이트에서 MCP·CLI 경로로 바로 받는 방법도 생겼다.)
+- **공식 사이트 — https://getdesign.md/ (2026-12-01 직접 확인)**
+  - **무엇인가**: 저장소의 `DESIGN.md`를 웹에서 보고 바로 받는 카탈로그. 브랜드별 페이지에서 토큰 앞부분을 라이트·다크 미리보기로 확인한 뒤 `Download DESIGN.md`로 내려받는다. 홈페이지에서 바로 열리는 브랜드가 **83개**로, 슬러그가 저장소 폴더와 같다(`apple`, `linear.app`, `figma`, `notion`, `vercel`, `stripe`, `nike`, `bmw-m`, `dell-1996`, `nintendo-2001` …).
+  - **운영**: VoltAgent 팀. 사이트의 Organization 메타데이터가 `github.com/VoltAgent/design-md-web`과 `github.com/VoltAgent/awesome-design-md`를 같은 곳으로 걸어 둔다.
+  - **MCP 연결**: 사이트가 MCP 서버를 직접 연다 — `claude mcp add --scope user --transport http getdesign https://getdesign.md/api/mcp`. Claude Code·Cursor·Codex·Gemini·VS Code·Windsurf·opencode 모두 같은 주소를 넣고, 처음 한 번만 브라우저로 로그인한다. 이후 "Apply the Apple design from getdesign.md to this project."처럼 요청하면 DESIGN.md를 저장하고 Tailwind 테마까지 맞춘다.
+  - **CLI**: `npx getdesign@latest add apple` — 저장소를 클론하지 않고 파일 한 장만 받는다. 위 "설치라는 게 없다"는 설명은 2026-12-01 기준으로는 절반만 맞다. 복사가 여전히 가장 빠르지만 이제 MCP·CLI 경로가 있다.
+  - **무료와 유료 경계**: 무료로 열람·다운로드되는 범위는 홈페이지에 실린 위 83개다. 사이트 카탈로그 전체는 `All 498`(New 195)로 표시되고, 전체 카탈로그·영상 템플릿 253종·영상 렌더는 **Pro 개인 $29/월**(팀 $39/시트/월, 연간 결제 시 2개월 무료). **Catalog Pass $99/월**은 45개 큐레이션 묶음을 매달 갱신하는 별도 상품이고, **Private DESIGN.md**는 원하는 사이트를 지정해 분석을 의뢰하는 맞춤 제작이다. 카탈로그에서 `landing page design`으로 표기된 항목(Eraser 등)은 DESIGN.md 파일 자체가 없고 분석 요청만 된다.
+  - **주의**: 모든 분석은 "공개적으로 관찰 가능한 패턴의 독립 분석"이라 원본 사이트와 100% 같지 않고, 각 페이지에 `Not affiliated with …` 고지가 붙는다.
+  - **참고 스레드**: https://www.threads.com/@ai.profitwise/post/DgXA8DUmXLK — "이미 검증된 웹사이트들의 UI/UX를 DESIGN.md 파일로 모아놓은 곳"으로 소개하며, `Download DESIGN.md`로 받아 AI에 적용하라고 안내한다.
+- **한계**: ① 실행 코드가 없는 정적 문서 모음이라 검사·자동 수정은 없음. ② 각 폴더 README가 "프리뷰는 getdesign.md로 옮겼다"고 안내하며, 저장소 README가 말하는 `preview.html`·`preview-dark.html`은 **저장소에 실제로 없다**. 지금은 getdesign.md가 미리보기·다운로드·MCP까지 맡고, 그 카탈로그는 저장소 84개보다 넓다(498개 항목). ③ 사이트의 공개 CSS를 토큰으로 옮긴 것이라 100% 재현은 아님. ④ 저장소 코드 기준 최근 푸시가 2026-10-28로 다섯 곳 중 가장 오래됐다(이슈는 활발).
 
 ### 2. UI UX Pro Max — https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
 
