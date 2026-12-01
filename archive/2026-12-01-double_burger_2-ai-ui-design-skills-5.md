@@ -111,7 +111,7 @@
 - **생성 / 최근 푸시**: 2026-03-31 / 2026-10-28 15:45 UTC · 릴리스 태그 없음 · 홈페이지 `getdesign.md/design-md-pro`
 - **무엇인가**: `DESIGN.md`는 구글 Stitch가 제안한 개념으로, AI 에이전트가 읽어 일관된 UI를 생성하는 **평문 디자인 시스템 문서**다. 이 저장소는 실제 웹사이트에서 그 문서를 추출해 모아 둔 컬렉션이다. `AGENTS.md`가 "프로젝트를 어떻게 만드는가"라면 `DESIGN.md`는 "어떻게 보여야 하는가"를 맡는다는 구분을 README가 명시한다.
 - **검증한 수량**: `design-md/` 아래 **84개 폴더**, 각 폴더에 **`DESIGN.md` 84개**(전수 카운트 일치) + `README.md`. 원문의 "84개 대기업"은 정확하다.
-- **구성**: AI·LLM 13, 개발도구 7, 백엔드·DB 9, 생산성 SaaS 8, 디자인 툴 6, 핀테크 9, 이커머스 6, 미디어 16, 자동차 7, 레트로 웹 2. 폴더명은 `apple`, `linear.app`, `figma`, `notion`, `vercel`, `stripe`, `nike`, `bmw-m`, `dell-1996` 같은 슬러그다.
+- **구성**: README 분류로 AI·LLM 13, 개발도구 7, 백엔드·DB 9, 생산성 SaaS 8, 디자인 툴 6, 핀테크 9, 이커머스 6, 미디어 16, 자동차 7, 레트로 웹 2 = **83개**. 저장소에 있는 84개 중 `design-md/slack` 하나가 README 목록에는 빠져 있다. 폴더명은 `apple`, `linear.app`, `figma`, `notion`, `vercel`, `stripe`, `nike`, `bmw-m`, `dell-1996` 같은 슬러그다.
 - **파일 형식**: 상단에 YAML 토큰 블록(`version`, `colors`, `typography`, `components`…), 이어서 `## Overview`, `## Colors`, `## Typography`, `## Layout`, `## Elevation & Depth`, `## Shapes`, `## Components`, `## Do's and Don'ts`, `## Responsive Behavior`, `## Iteration Guide`, `## Known Gaps` 섹션. Apple 파일은 562줄·37KB로, 색상값은 전부 `#0066cc` 같은 실제 헥스값이고 `{token.refs}` 참조 규칙, 상태(Default/Active)만 문서화하라는 지침, "다크 모드 대응은 분석한 페이지에 없었다" 같은 **미확인 항목의 명시**까지 들어 있다.
 - **설치**: 설치라는 게 없다. 사이트 하나의 `DESIGN.md`를 프로젝트 루트에 복사하고 "이 디자인대로 페이지를 만들어라"라고 하면 끝. Google Stitch에서도 같은 파일을 읽는다.
 - **한계**: ① 실행 코드가 없는 정적 문서 모음이라 검사·자동 수정은 없음. ② 각 폴더 README가 "프리뷰는 getdesign.md로 옮겼다"고 안내하며, 저장소 README가 말하는 `preview.html`·`preview-dark.html`은 **저장소에 실제로 없다**. ③ 사이트의 공개 CSS를 토큰으로 옮긴 것이라 100% 재현은 아님. ④ 저장소 코드 기준 최근 푸시가 2026-10-28로 다섯 곳 중 가장 오래됐다(이슈는 활발).
@@ -170,7 +170,7 @@
 
 | 원문 주장 | 확인 결과 | 판정 |
 | --- | --- | --- |
-| Awesome DESIGN.md — 실제 대기업 84곳 | `design-md/*/DESIGN.md` **84개** 전수 확인 | 일치 |
+| Awesome DESIGN.md — 실제 대기업 84곳 | `design-md/*/DESIGN.md` **84개** 전수 확인. 다만 README 목록에는 83개만 실려 `slack`이 빠져 있다 | 일치(수량) |
 | UI UX Pro Max — UI 스타일 80종 | `styles.csv` 89행 = active 51 + supplemental 29 + deprecated 9. "검색 가능 80"은 51+29 | 일치(표기 기준) |
 | UI UX Pro Max — 조판 추론 규칙 194개 | `ui-reasoning.csv` **194행**(제품 유형별 추론 규칙). 조판 데이터는 `typography.csv` **74쌍**으로 별개 | 숫자 일치, 이름 부정확 |
 | Taste Skill — 생성 후 브라우저로 자체 검수 | `consistency.mjs`가 1440·1024·820·768·390에서 헤드리스 크롬 렌더, PASS/WARN/FAIL + `gate.mjs` 마무리 게이트 | 일치 |
