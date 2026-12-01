@@ -5,7 +5,7 @@
 - **출처**: https://x.com/double_burger_2/status/2127331754931634524
 - **관련 링크**: https://github.com/VoltAgent/awesome-design-md · **공식 카탈로그 사이트 https://getdesign.md/** · https://github.com/nextlevelbuilder/ui-ux-pro-max-skill · https://github.com/Leonxlnx/taste-skill · https://github.com/pbakaus/impeccable · https://github.com/emilkowalski/skills
 - **게시물 반응**: 조회 19,761 · 마음 316 · 재게시 39 · 답글 7 · 북마크 385 (2026-12-01 13:30 확인)
-- **확인 시각**: 2026-12-01 13:30~13:50 (KST), 다섯 저장소 모두 `gh api`로 메타데이터·README·트리·데이터 파일을 직접 받아 확인한 내용만 정리
+- **확인 시각**: 2026-12-01 13:30~13:50 (KST), 다섯 저장소 모두 `gh api`로 메타데이터·README·트리·데이터 파일을 직접 받아 확인한 내용만 정리 · 공식 카탈로그 사이트 getdesign.md는 2026-12-01 18:00~18:05 추가 확인
 
 ---
 
