@@ -91,6 +91,8 @@ gh workflow run agent-testers.yml -f source_repo=you/app -f app_id=com.you.app \
 # 20대 전부: -f android_personas=all -f ios_personas=all
 ```
 
+**전제**: Claude Code는 Pro·Max·Ultra·Team·Enterprise 또는 Console 계정이 있어야 하고, **free claude.ai 플랜에는 포함되지 않는다**(Anthropic 문서).
+
 **프레임워크 자동 감지**: Flutter · React Native/Expo · 네이티브 Kotlin/Java · Swift/Objective-C · Kotlin Multiplatform · Capacitor/Ionic · NativeScript(베타) · .NET MAUI(베타). 그 밖에는 `android_build`/`ios_build`에 빌드 명령과 산출물 경로를 직접 준다.
 
 ## 한계와 주의
@@ -107,7 +109,7 @@ gh workflow run agent-testers.yml -f source_repo=you/app -f app_id=com.you.app \
 
 **① 구글 플레이 "12명 테스터" 요건을 대신하지 못한다.** 답글에서 바로 나온 질문(`bororobae`: "이거 안드로이드 출시전 테스트 12명이 해줘야하는 그거 대신할 수 있는거예요?", `armyroadkr`: "저도 이게 궁금")에 대한 답은 **아니오**다. Google Play 고객센터 문서는 2023-11-13 이후 생성된 개인 개발자 계정에 대해 "참여를 선택한 최소 12명의 테스터가 **14일 연속** 비공개 테스트에 참여"를 프로덕션 액세스 신청 조건으로 규정한다. 여기서 세는 것은 구글 계정으로 테스트에 참여를 선택한 사람이고, 에뮬레이터에서 도는 AI 에이전트는 테스터로 집계되지 않는다(문서 문언에 근거한 해석이며, 도구로 실측한 것은 아니다). 즉 이 도구는 **12명 테스트를 시작하기 전에 품질을 끌어올리는 단계**에 쓴다.
 
-**② 안드로이드에는 이미 무료 자체 도구가 있다.** 같은 문서가 Play Console의 **사전 출시 보고서**(pre-launch report)를 안내한다. 크래시·스크린샷 중심이라 "일본어 기기에서 Get started만 영어", "최대 글자 크기에서 대화상자를 못 씀" 같은 판단은 하지 못한다 — 이 도구가 메우는 빈칸이 정확히 그 층이다.
+**② 안드로이드에는 Play Console의 사전 출시 보고서가 이미 있다.** 같은 문서가 **사전 출시 보고서**(pre-launch report)를 안내한다. 업로드한 앱을 Google 기기에서 돌려 안정성(크래시·ANR)·성능·접근성(콘텐츠 라벨, 터치 대상 크기, 저대비)·언어별 스크린샷을 기기 단위로 보여 준다. 다만 "일본어 기기에서 Get started만 영어", "최대 글자 크기에서 대화상자를 못 씀" 같은 **의미 판단**은 하지 않는다 — 이 도구가 메우는 빈칸이 정확히 그 층이다.
 
 **③ 지우의 개인 프로젝트에 맞는 지점.** Flutter·React Native·네이티브면 자동 감지로 바로 돌아간다. 한국어 사용자 화면은 **minjun**(iPad Pro 13인치·한국어·작은 글씨·다크) 페르소나로 태블릿 레이아웃을, `grace`(Pixel 7 200% 글씨)로 큰 글씨 잘림을 먼저 볼 만하다. 개인 앱은 대개 사용자가 1명이라 사람 베타테스트로는 절대 도달하지 못하는 조합(스웨덴어+최대 글씨 같은)을 대신 훑어 주는 것이 이 도구의 값이다.
 
