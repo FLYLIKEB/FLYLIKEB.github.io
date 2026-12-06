@@ -7,8 +7,8 @@ sitemap: false
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="refresh" content="0; url=https://flylikeb.github.io/archive/skills-plugins/2026-11-26-lucian__03-app-store-compliance-skill.html">
-<link rel="canonical" href="https://flylikeb.github.io/archive/skills-plugins/2026-11-26-lucian__03-app-store-compliance-skill.html">
+<meta http-equiv="refresh" content="0; url=https://flylikeb.github.io/archive/qa-release/2026-11-26-lucian__03-app-store-compliance-skill.html">
+<link rel="canonical" href="https://flylikeb.github.io/archive/qa-release/2026-11-26-lucian__03-app-store-compliance-skill.html">
 <title>이 글이 옮겨졌습니다 — 'app-store-compliance' 스킬 — 앱스토어 심사 거절 패턴 124개 사전 점검</title>
 <style>
 body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#142419;color:#edefe6;font-family:'Pretendard',system-ui,sans-serif;padding:24px}
@@ -21,9 +21,9 @@ a{color:#a8d5b5}
 <div class="box">
 <p class="k">아카이브 · 이동됨</p>
 <p>이 글은 주제별 폴더로 옮겨졌습니다. 잠시 후 새 주소로 이동합니다.</p>
-<p><a href="https://flylikeb.github.io/archive/skills-plugins/2026-11-26-lucian__03-app-store-compliance-skill.html">https://flylikeb.github.io/archive/skills-plugins/2026-11-26-lucian__03-app-store-compliance-skill.html</a></p>
+<p><a href="https://flylikeb.github.io/archive/qa-release/2026-11-26-lucian__03-app-store-compliance-skill.html">https://flylikeb.github.io/archive/qa-release/2026-11-26-lucian__03-app-store-compliance-skill.html</a></p>
 <p><a href="https://flylikeb.github.io/archive/">전체 목록 보기 →</a></p>
 </div>
-<script>location.replace("https://flylikeb.github.io/archive/skills-plugins/2026-11-26-lucian__03-app-store-compliance-skill.html");</script>
+<script>location.replace("https://flylikeb.github.io/archive/qa-release/2026-11-26-lucian__03-app-store-compliance-skill.html");</script>
 </body>
 </html>

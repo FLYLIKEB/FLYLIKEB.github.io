@@ -7,8 +7,8 @@ sitemap: false
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="refresh" content="0; url=https://flylikeb.github.io/archive/skills-plugins/2026-12-05-company-code-messenger-onboarding-tools.html">
-<link rel="canonical" href="https://flylikeb.github.io/archive/skills-plugins/2026-12-05-company-code-messenger-onboarding-tools.html">
+<meta http-equiv="refresh" content="0; url=https://flylikeb.github.io/archive/agent-workflows/2026-12-05-company-code-messenger-onboarding-tools.html">
+<link rel="canonical" href="https://flylikeb.github.io/archive/agent-workflows/2026-12-05-company-code-messenger-onboarding-tools.html">
 <title>이 글이 옮겨졌습니다 — 새 회사 첫 주에 사내 코드·메신저를 한 번에 파악하는 도구 29선 — Git 아키텍처 맵부터 Slack·ClickUp 히스토리, 사내 지식 통합까지 (실무 위험 표시)</title>
 <style>
 body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#142419;color:#edefe6;font-family:'Pretendard',system-ui,sans-serif;padding:24px}
@@ -21,9 +21,9 @@ a{color:#a8d5b5}
 <div class="box">
 <p class="k">아카이브 · 이동됨</p>
 <p>이 글은 주제별 폴더로 옮겨졌습니다. 잠시 후 새 주소로 이동합니다.</p>
-<p><a href="https://flylikeb.github.io/archive/skills-plugins/2026-12-05-company-code-messenger-onboarding-tools.html">https://flylikeb.github.io/archive/skills-plugins/2026-12-05-company-code-messenger-onboarding-tools.html</a></p>
+<p><a href="https://flylikeb.github.io/archive/agent-workflows/2026-12-05-company-code-messenger-onboarding-tools.html">https://flylikeb.github.io/archive/agent-workflows/2026-12-05-company-code-messenger-onboarding-tools.html</a></p>
 <p><a href="https://flylikeb.github.io/archive/">전체 목록 보기 →</a></p>
 </div>
-<script>location.replace("https://flylikeb.github.io/archive/skills-plugins/2026-12-05-company-code-messenger-onboarding-tools.html");</script>
+<script>location.replace("https://flylikeb.github.io/archive/agent-workflows/2026-12-05-company-code-messenger-onboarding-tools.html");</script>
 </body>
 </html>
