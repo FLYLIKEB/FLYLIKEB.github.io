@@ -2,6 +2,7 @@
 layout: none
 title: "프론트 · 디자인 — 선립"
 ---
+{::nomarkdown}
 <!doctype html><html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>프론트 · 디자인 — 선립</title><style>
@@ -36,3 +37,4 @@ aside {font-size:.875rem; margin:1rem 0}
 <li><time>11.28</time><div><a href="2026-11-28-aeng_kkang-generate-icons-skill.html">디자인 시스템에 맞춰 아이콘 세트를 새로 그려주는 &#x27;generate-icons&#x27; 스킬</a><p>디자인 시스템 톤에 맞춰 아이콘 세트를 새로 그려주는 generate-icons 스킬.</p></div></li>
 </ul>
 </main></body></html>
+{:/nomarkdown}
