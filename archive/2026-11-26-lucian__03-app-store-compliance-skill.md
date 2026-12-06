@@ -1,61 +1,29 @@
-# 'app-store-compliance' 스킬 — 앱스토어 심사 거절 패턴 124개 사전 점검
-
-- **작성자**: 루샨 lucian (@lucian__03)
-- **작성 시각**: 2026-11-26 16:03 (KST) · 오후 4:03 · 2026년 11월 26일
-- **출처**: https://x.com/lucian__03/status/2125847774067343789
-- **관련 링크**: https://github.com/mjmirza/app-store-compliance
-
 ---
-
-## 본문
-
-바이브코딩으로 iOS, 안드로이드 앱 만드시는 분들!! 💫
-
-해외에서 핫한.. 개쩌는 스킬 하나 소개드려요!
-
-불과 6일 만에... 깃허브 스타가 약 2k → 6.5k까지 폭증한 스킬입니다.
-
-바로 'app-store-compliance'라는 스킬인데요!
-
-애플 앱스토어와 구글 플레이스토어의 심사 거절 패턴 124개와 해결 방법을 정리해 놓은 스킬입니다.
-(무려 17년 소프트웨어 개발 경력의 개발자가 만든 스킬 ㄷㄷㄷ)
-
-1. 개인정보 및 권한 설정 문제
-2. 인앱 결제 정책 위반
-3. 회원탈퇴 기능 누락
-4. 앱 소개 및 스토어 등록 정보 문제
-5. 플랫폼별 심사 가이드라인 위반
-등등....
-
-이러한 문제들을 앱을 제출하기 전에 AI가 미리 점검하고, 어떤 부분을 어떻게 수정해야 하는지까지 알려줍니다.
-
-심지어 Hook까지 설치하면 치명적인 문제가 발견됐을 때 앱 제출 명령 자체를 막아줍니다.
-(물론 심사 통과를 100% 보장하는 건 아니지만.. 노하우가 꽉꽉 담겨 있는 스킬이다 보니.. 매우 유용할 듯합니다)
-
-클로드코드, 코덱스, 커서, 안티그래비티, 오픈코드 등에서도 사용 가능합니다.
-
-앱 심사에서 한 번이라도 리젝당해 보신 분들이라면.. 한번 써보시는거 어떠세요?
-
-깃헙 링크는 타래에 남겨두겠습니다!
-
+layout: null
+sitemap: false
 ---
-
-## 작성자 타래
-
-### 타래 1
-
-🔗 깃허브 링크입니다! (앱 심사 사전 체크 Skill)
-https://github.com/mjmirza/app-store-compliance
-
-### 타래 2
-
-🍯 스킬 설치 방법! (앱 심사 거절 사유를 미리 점검해주는 skill)
-
-클로드코드, 코덱스 등에서 아래 프롬프트를 그대로 복붙하시면 됩니다.
-
-프롬프트:
-"""
-https://github.com/mjmirza/app-store-compliance 공식 README를 참고해서 이 스킬을 설치해줘.
-"""
-
-터미널에서 직접 설치하는 방법도 깃허브에 나와 있습니다!
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="0; url=https://flylikeb.github.io/archive/skills-plugins/2026-11-26-lucian__03-app-store-compliance-skill.html">
+<link rel="canonical" href="https://flylikeb.github.io/archive/skills-plugins/2026-11-26-lucian__03-app-store-compliance-skill.html">
+<title>이 글이 옮겨졌습니다 — 'app-store-compliance' 스킬 — 앱스토어 심사 거절 패턴 124개 사전 점검</title>
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#142419;color:#edefe6;font-family:'Pretendard',system-ui,sans-serif;padding:24px}
+a{color:#a8d5b5}
+.box{max-width:34rem;line-height:1.7}
+.k{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#8fae96}
+</style>
+</head>
+<body>
+<div class="box">
+<p class="k">아카이브 · 이동됨</p>
+<p>이 글은 주제별 폴더로 옮겨졌습니다. 잠시 후 새 주소로 이동합니다.</p>
+<p><a href="https://flylikeb.github.io/archive/skills-plugins/2026-11-26-lucian__03-app-store-compliance-skill.html">https://flylikeb.github.io/archive/skills-plugins/2026-11-26-lucian__03-app-store-compliance-skill.html</a></p>
+<p><a href="https://flylikeb.github.io/archive/">전체 목록 보기 →</a></p>
+</div>
+<script>location.replace("https://flylikeb.github.io/archive/skills-plugins/2026-11-26-lucian__03-app-store-compliance-skill.html");</script>
+</body>
+</html>

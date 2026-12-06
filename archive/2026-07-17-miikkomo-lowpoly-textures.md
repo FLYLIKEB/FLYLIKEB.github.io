@@ -1,21 +1,29 @@
-# 미꼬모의 저화질 로우폴리 텍스처 실험
-
-미꼬모(@miikkomo)가 2026년 7월 17일 인스타그램에 올린 11장짜리 게시물. 2026년 12월 5일 본문과 슬라이드 1–11을 확인했다. [원문](https://www.instagram.com/p/Da421MvE0LQ/) · [사용자가 공유한 마지막 장](https://www.instagram.com/p/Da421MvE0LQ/?img_index=11)
-
-## 슬라이드별 내용
-
-| 장 | 내용 |
-|---|---|
-| 1–2 | 일부러 완성도를 낮춘 듯한 표현을 AI에 요청하는 실험의 두 번째 편을 소개한다. |
-| 3 | 통나무처럼 보이는 의자 작품에서 아이디어를 얻었다. 단순한 입체 위에 어떤 표면을 씌우느냐에 주목한다. |
-| 4–5 | 나무껍질의 어두운 세로 골과 수박 껍질의 짙은 줄무늬. 확대하면 경계와 작은 색 변화가 뭉쳐 보인다. |
-| 6–8 | 딸기의 씨, 토마토의 꼭지, 레몬 껍질의 반점을 각각 펼친 표면 이미지로 보여준다. 낮은 해상도에서도 대상을 짐작할 만한 특징이 남는다. |
-| 9 | 제작 도구는 Midjourney. 작성자는 낮은 해상도 이미지를 스타일 참조로 함께 쓰는 방법을 소개한다. |
-| 10 | 수박 껍질을 면수가 적은 입체에 감싼 결과. 줄무늬가 모델의 각진 실루엣을 따라 돌아간다. |
-| 11 | 시리즈의 후속 편을 예고하는 마무리 카드. |
-
-## 제작 방식 메모
-
-먼저 물체의 표면을 평면으로 펼친 텍스처를 만든다. 원근과 강한 조명을 배제하고 큰 무늬를 남긴 채 잔무늬와 색의 경계를 압축 이미지처럼 부드럽게 뭉갠다. 이 표면을 단순한 메시의 면에 매핑하면 카메라를 옮겨도 무늬가 물체에 붙어 있고, 바깥 윤곽은 다각형으로 읽힌다.
-
-하찮은 돌에서는 나무 기둥과 찻상처럼 표면이 넓은 소품에 먼저 적용하기 좋다. 눈과 입, UI 글자는 각각의 크기와 대비를 유지하면 같은 장면 안에서 표정과 조작이 계속 읽힌다. 이 마지막 문단은 프로젝트 적용 메모다.
+---
+layout: null
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="0; url=https://flylikeb.github.io/archive/3d-game/2026-07-17-miikkomo-lowpoly-textures.html">
+<link rel="canonical" href="https://flylikeb.github.io/archive/3d-game/2026-07-17-miikkomo-lowpoly-textures.html">
+<title>이 글이 옮겨졌습니다 — 미꼬모의 저화질 로우폴리 텍스처 실험</title>
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#142419;color:#edefe6;font-family:'Pretendard',system-ui,sans-serif;padding:24px}
+a{color:#a8d5b5}
+.box{max-width:34rem;line-height:1.7}
+.k{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#8fae96}
+</style>
+</head>
+<body>
+<div class="box">
+<p class="k">아카이브 · 이동됨</p>
+<p>이 글은 주제별 폴더로 옮겨졌습니다. 잠시 후 새 주소로 이동합니다.</p>
+<p><a href="https://flylikeb.github.io/archive/3d-game/2026-07-17-miikkomo-lowpoly-textures.html">https://flylikeb.github.io/archive/3d-game/2026-07-17-miikkomo-lowpoly-textures.html</a></p>
+<p><a href="https://flylikeb.github.io/archive/">전체 목록 보기 →</a></p>
+</div>
+<script>location.replace("https://flylikeb.github.io/archive/3d-game/2026-07-17-miikkomo-lowpoly-textures.html");</script>
+</body>
+</html>
