@@ -141,7 +141,7 @@ command = /opt/homebrew/bin/tmux new-session -A -s main
 ### 상태줄 (statusline)
 
 - Claude Code `/statusline` 후 "모델명과 컨텍스트 사용량, git 브랜치 표시해줘"라고 하면 스크립트를 만들고 설정까지 써 준다(Boris Cherny Threads).
-- 실사용 예: 컨텍스트·5시간/주간 한도·리셋 시각을 한 줄에(@qualiteg_hq), 종량제면 세션 금액을 원화로(@_TK_YM_, @yomi_se_teiten — 표시 금액은 정가 기준 추정치라 청구액과 다를 수 있음), 무료 도구 Orpheus(@mjones).
+- 실사용 예: 컨텍스트·5시간/주간 한도·리셋 시각을 한 줄에(@qualiteg_hq), 종량제면 세션 금액을 원화로(`@_TK_YM_`, `@yomi_se_teiten` — 표시 금액은 정가 기준 추정치라 청구액과 다를 수 있음), 무료 도구 Orpheus(@mjones).
 - 상태줄이 비어 있으면 exit code를 본다: 126=chmod +x, 127=경로 오류, 1=스크립트 오류(끝에 `exit 0`).
 
 ### 렌더링·터미널 상태
@@ -197,7 +197,7 @@ command = /opt/homebrew/bin/tmux new-session -A -s main
 ### Threads
 
 - @boris_cherny, 2026-01-31 — "The team loves Ghostty! … /statusline … 음성 받아쓰기(fn 두 번)" https://www.threads.com/@boris_cherny/post/DUMZx0YEiR4
-- @boris_cherny, 2026-02-20 — "claude --worktree / --tmux로 병렬 세션 격리" https://www.threads.com/@boris_cherny/post/DVAAoZ3gYut
+- @boris_cherny, 2026-02-20 — `claude --worktree` / `--tmux`로 병렬 세션 격리 https://www.threads.com/@boris_cherny/post/DVAAoZ3gYut
 - @boris_cherny, 2026-03-29 — "git worktree 지원, 수십 개 Claude를 동시에" https://www.threads.com/@boris_cherny/post/DWfjtLTFBhu
 - @qjc.ai, 2026-02-06 — Split Pane은 tmux 또는 iTerm2(Python API) 필요 https://www.threads.com/@qjc.ai/post/DUb_7xkDFJn
 - @qjc.ai, 2026-02-21 — 세션 5개 동시 `claude -w feature-auth --tmux` https://www.threads.com/@qjc.ai/post/DVDEHdxkqdy
@@ -226,7 +226,7 @@ command = /opt/homebrew/bin/tmux new-session -A -s main
 - @trondhindenes, 12/5 — Ghostty+oh-my-zsh+starship+z/thefuck+karabiner https://x.com/trondhindenes/status/2128887783599309040
 - @KalinJunYAI, 12/4 — "ghostty + oh-my-zsh + raycast" https://x.com/KalinJunYAI/status/2128812014902677885
 - @elliehuxtable, 11/30 — zsh+starship+자동완성+syntax highlight+Atuin https://x.com/elliehuxtable/status/2127299245023920492
-- @_TK_YM_, 12/4 — statusline에 원화 금액 https://x.com/_TK_YM_/status/2128778861458415924
+- `@_TK_YM_`, 12/4 — statusline에 원화 금액 https://x.com/_TK_YM_/status/2128778861458415924
 - @qualiteg_hq, 11/16 — statusline에 컨텍스트·5시간/주간 잔량 https://x.com/qualiteg_hq/status/2122092267490226425
 - @kvndotgg, 12/6 — wrkpanel 제약(Node 22.13+, tmux 3.2+, macOS 전용, Claude Code 내부 의존) https://x.com/kvndotgg/status/2129444249666290079
 
