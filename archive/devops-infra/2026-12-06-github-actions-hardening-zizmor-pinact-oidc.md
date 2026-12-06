@@ -248,6 +248,7 @@ jobs:
 
 **pr-agent** (MIT, 16,904★, v0.51.0) — 오픈소스 PR 리뷰 에이전트. README 예시:
 
+{% raw %}
 ```yaml
 on:
   pull_request:
@@ -265,6 +266,7 @@ jobs:
           OPENAI_KEY: ${{ secrets.OPENAI_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 ```
+{% endraw %}
 
 > 예시가 `@main`이다. **운영 워크플로에는 SHA로 고정**한다. 그리고 `OPENAI_KEY`가 있는 job은 **외부 PR 코드를 실행하지 않도록** 분리한다(리뷰 job과 테스트 job을 같은 워크플로에 두지 않는 편이 안전).
 
@@ -277,7 +279,7 @@ jobs:
 - **재사용 워크플로 호출**은 `jobs.<id>.uses: org/repo/.github/workflows/x.yml@<SHA>`. `@v1`은 tj-actions와 같은 방식으로 움직일 수 있다.
 - **매트릭스는 실패를 빨리 멈춘다**: `strategy.fail-fast: true`(기본)가 대부분 맞다. 전체 결과를 다 보고 싶을 때만 false.
 - **매트릭스 폭발 주의**: OS 3 × 런타임 4 × DB 2 = 24 job. PR마다 24개를 돌리면 대기열이 밀린다. PR은 대표 조합 4개, main은 전체로 나눈다.
-- **캐시 키 설계**: `${{ runner.os }}-${{ hashFiles('**/lockfile') }}` + `restore-keys`로 부분 재사용. 락파일이 바뀌면 새 캐시.
+- **캐시 키 설계**: `{% raw %}${{ runner.os }}-${{ hashFiles('**/lockfile') }}{% endraw %}` + `restore-keys`로 부분 재사용. 락파일이 바뀌면 새 캐시.
 - **`workflow_dispatch` 입력 검증**: 입력값이 `run:`으로 들어가면 템플릿 인젝션이다. `env:`로 넘기고 셸에서 `"$VAR"`로 받는다.
 
 ---

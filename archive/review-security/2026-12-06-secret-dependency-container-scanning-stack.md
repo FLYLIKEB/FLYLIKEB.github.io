@@ -73,6 +73,7 @@ repos:
 
 **GitHub Actions** — 액션은 v3가 최신(Node 24 런타임). 조직 저장소는 `GITLEAKS_LICENSE`가 필요하다(개인 계정은 불필요).
 
+{% raw %}
 ```yaml
 name: gitleaks
 on: [pull_request, push, workflow_dispatch]
@@ -87,6 +88,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITLEAKS_LICENSE: ${{ secrets.GITLEAKS_LICENSE }}
 ```
+{% endraw %}
 
 **주의점**
 - `--redact`를 안 붙이면 **탐지된 시크릿이 CI 로그에 그대로 찍힌다.** 기본값이 100% 마스킹이지만, 리포트 파일(`-r`)에도 마스킹이 적용되는지 확인하고 붙인다.
@@ -160,6 +162,7 @@ trivy repo https://github.com/org/repo
 trivy image --format sarif -o trivy.sarif my-app:latest
 ```
 
+{% raw %}
 ```yaml
 - name: Trivy (image)
   uses: aquasecurity/trivy-action@v0.36.0   # 2026-12-06 기준 최신 릴리스(2026-04-22) — 워크플로에는 SHA 고정 권장
@@ -170,6 +173,7 @@ trivy image --format sarif -o trivy.sarif my-app:latest
     severity: CRITICAL,HIGH
     exit-code: "1"
 ```
+{% endraw %}
 
 > 위 액션은 `aquasecurity/trivy-action` **v0.36.0**(1,485★, 2026-12-06 조회)이다. 태그는 움직일 수 있으므로 실제 워크플로에는 커밋 SHA로 넣는다.
 
@@ -192,6 +196,7 @@ semgrep ci                  # 프로젝트 루트에서
 semgrep -e '$X == $X' --lang=py path/to/src
 ```
 
+{% raw %}
 ```yaml
 - name: Semgrep
   run: |
@@ -200,6 +205,7 @@ semgrep -e '$X == $X' --lang=py path/to/src
   env:
     SEMGREP_APP_TOKEN: ${{ secrets.SEMGREP_APP_TOKEN }}
 ```
+{% endraw %}
 
 **주의점**
 - `semgrep ci`는 Semgrep 플랫폼 토큰이 전제다. **코드가 외부로 나가면 안 되는 조직**은 `semgrep scan --config <로컬 규칙>`으로 오프라인 운영해야 한다(레지스트리에서 규칙을 받아오는 `--config auto`도 네트워크를 쓴다).

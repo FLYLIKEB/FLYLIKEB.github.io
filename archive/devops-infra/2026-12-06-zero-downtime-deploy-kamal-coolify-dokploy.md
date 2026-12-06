@@ -117,6 +117,7 @@ proxy:
 
 **GitHub Actions에서 배포**
 
+{% raw %}
 ```yaml
 name: deploy
 on:
@@ -142,6 +143,7 @@ jobs:
         env:
           KAMAL_REGISTRY_PASSWORD: ${{ secrets.KAMAL_REGISTRY_PASSWORD }}
 ```
+{% endraw %}
 
 **주의**
 - **배포 키는 저장소 단위로 제한**한다. `authorized_keys`에 `command=` 제한을 걸거나, 배포 전용 사용자로.
@@ -237,6 +239,7 @@ CMD ["node", "dist/server.js"]
 
 ### GitHub Actions 캐시 (공식 문서 기준)
 
+{% raw %}
 ```yaml
 - uses: docker/setup-buildx-action@<SHA>
 - uses: docker/build-push-action@v7.4.0
@@ -247,6 +250,7 @@ CMD ["node", "dist/server.js"]
     cache-from: type=gha
     cache-to: type=gha,mode=max
 ```
+{% endraw %}
 
 - `type=gha`는 GitHub Actions 캐시 서비스를 쓴다. **`url`·`token`은 build-push-action이 자동으로 채운다**(문서 명시).
 - **이미지가 여러 개면 `scope`를 나눈다.** 기본 scope(`buildkit`)를 공유하면 마지막 빌드가 이전 캐시를 덮어쓴다.

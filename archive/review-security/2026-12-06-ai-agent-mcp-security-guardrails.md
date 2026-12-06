@@ -80,6 +80,7 @@ uvx snyk-agent-scan@latest ./SKILL.md --no-skills
 - 저장소: [anthropics/claude-code-security-review](https://github.com/anthropics/claude-code-security-review) · **MIT** · **7,280★** · 마지막 푸시 2026-02-11 · **정식 릴리스 없음**(README가 `@main` 사용을 안내)
 - 방식: PR에서는 **변경된 파일만**(diff-aware) 분석하고, 발견 사항을 PR 코멘트로 남긴다. 오탐 필터(DoS·rate limit·메모리 소진 등 저영향 항목 제외)가 기본 내장. Claude Code에는 같은 기능의 `/security-review` 슬래시 커맨드가 기본 포함된다.
 
+{% raw %}
 ```yaml
 name: Security Review
 permissions:
@@ -99,6 +100,7 @@ jobs:
           comment-pr: true
           claude-api-key: ${{ secrets.CLAUDE_API_KEY }}
 ```
+{% endraw %}
 
 **README가 직접 밝힌 보안 주의 (그대로 옮김)**
 > "This action is not hardened against prompt injection attacks and should only be used to review trusted PRs." — 저장소 설정에서 **"Require approval for all external contributors"**를 켜서, 관리자가 PR을 검토한 뒤에만 워크플로가 돌게 하라고 권고한다.
