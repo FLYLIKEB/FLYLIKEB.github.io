@@ -4,7 +4,7 @@ title: "아카이브 — 선립"
 
 # 아카이브
 
-공유받은 링크와 자료를 주제별로 정리해 둔 곳입니다. 5개 폴더, 20편.
+공유받은 링크와 자료를 주제별로 정리해 둔 곳입니다. 5개 폴더, 21편.
 
 - 🧭 [에이전트 워크플로 · 터미널 · 메모리](#agent-workflows)
 - 🛡️ [코드 리뷰 · 보안 · 가드레일](#review-security)
@@ -58,12 +58,13 @@ AI 에이전트를 실제로 굴리는 법 — 스킬·플러그인 생태계, �
 
 <a id="frontend-design"></a>
 
-## 🎨 프론트 · 디자인 · 5편
+## 🎨 프론트 · 디자인 · 6편
 
 UI/UX, 디자인 시스템, 레퍼런스 사이트와 디자인 결과물을 뽑아내는 스킬.
 
 | 날짜 | 글 | 기능 |
 |---|---|---|
+| 12.04 | [AI 디자인 도구 5종 설치 가이드 — Astryx·Hallmark·21st MCP·Hairline·Unslop](frontend-design/2026-12-04-moodmode-ai-design-tools-5-setup.html) | 무드모드가 정리한 'AI에게 설치를 맡기는' 디자인 도구 5종 — 공식 저장소·실제 설치 명령·프롬프트·21st MCP 무료 한도와 API 키 주의까지. |
 | 12.01 | [AI 티 빼고 디자이너 수준 UI — 무료 오픈소스 Skill 5선](frontend-design/2026-12-01-double_burger_2-ai-ui-design-skills-5.html) | AI 티 빼고 디자이너 수준 UI를 뽑는 무료 오픈소스 디자인 스킬 5선. |
 | 12.01 | [What the Frontend? — 웹사이트를 효과·기술·라이브러리로 뜯어 놓은 갤러리](frontend-design/2026-12-01-teamdig-official-what-the-frontend.html) | 웹사이트를 효과·기술·라이브러리로 뜯어 보여주는 갤러리 What the Frontend?. |
 | 11.30 | [무료 웹·모바일 UI 디자인 & 애니메이션 리소스 7선](frontend-design/2026-11-30-lucass0x-design-resources-7.html) | 무료 웹·모바일 UI 디자인과 애니메이션 레퍼런스 사이트 7선. |
