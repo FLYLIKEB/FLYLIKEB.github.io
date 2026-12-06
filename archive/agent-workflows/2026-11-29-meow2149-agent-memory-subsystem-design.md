@@ -1,4 +1,5 @@
 ---
+image: "https://flylikeb.github.io/archive/assets/covers/2026-11-29-meow2149-agent-memory-subsystem-design.webp"
 title: "에이전트 장기 기억 시스템(Memory Subsystem) 9단계 설계 — Codex·Claude Code·OpenClaw·Hermes를 훑고 다시 짠 구조"
 archive_category: agent-workflows
 date: 2026-11-29

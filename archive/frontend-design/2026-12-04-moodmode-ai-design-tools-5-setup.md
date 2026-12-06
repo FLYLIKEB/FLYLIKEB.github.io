@@ -1,4 +1,5 @@
 ---
+image: "https://flylikeb.github.io/archive/assets/covers/2026-12-04-moodmode-ai-design-tools-5-setup.webp"
 title: "AI 디자인 도구 5종 설치 가이드 — Astryx·Hallmark·21st MCP·Hairline·Unslop"
 archive_category: frontend-design
 date: 2026-12-04

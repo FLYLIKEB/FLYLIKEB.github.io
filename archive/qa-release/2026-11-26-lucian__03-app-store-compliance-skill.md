@@ -1,4 +1,5 @@
 ---
+image: "https://flylikeb.github.io/archive/assets/covers/2026-11-26-lucian__03-app-store-compliance-skill.webp"
 title: "'app-store-compliance' 스킬 — 앱스토어 심사 거절 패턴 124개 사전 점검"
 archive_category: qa-release
 date: 2026-11-26

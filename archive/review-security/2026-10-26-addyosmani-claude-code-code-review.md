@@ -1,4 +1,5 @@
 ---
+image: "https://flylikeb.github.io/archive/assets/covers/2026-10-26-addyosmani-claude-code-code-review.webp"
 title: "Claude Code 팀의 코드 리뷰 — 6개 층의 검증, 그리고 '읽었는가' 대신 '무엇이 잘못될 수 있는가'"
 archive_category: review-security
 date: 2026-10-26

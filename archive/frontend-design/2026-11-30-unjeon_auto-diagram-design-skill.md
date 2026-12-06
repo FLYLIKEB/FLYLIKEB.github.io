@@ -1,4 +1,5 @@
 ---
+image: "https://flylikeb.github.io/archive/assets/covers/2026-11-30-unjeon_auto-diagram-design-skill.webp"
 title: "다이어그램 52종을 브랜드 톤으로 뽑아주는 'diagram-design' 스킬"
 archive_category: frontend-design
 date: 2026-11-30

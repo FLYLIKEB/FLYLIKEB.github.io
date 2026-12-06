@@ -1,4 +1,5 @@
 ---
+image: "https://flylikeb.github.io/archive/assets/covers/2026-11-28-aeng_kkang-generate-icons-skill.webp"
 title: "디자인 시스템에 맞춰 아이콘 세트를 새로 그려주는 'generate-icons' 스킬"
 archive_category: frontend-design
 date: 2026-11-28

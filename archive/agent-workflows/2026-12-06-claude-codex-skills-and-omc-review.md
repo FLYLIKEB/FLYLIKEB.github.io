@@ -1,4 +1,5 @@
 ---
+image: "https://flylikeb.github.io/archive/assets/covers/2026-12-06-claude-codex-skills-and-omc-review.webp"
 title: "Claude Code·Codex 인기 스킬·플러그인과 OMC 여론 — 2026년 12월 정리"
 archive_category: agent-workflows
 date: 2026-12-06

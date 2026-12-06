@@ -1,4 +1,5 @@
 ---
+image: "https://flylikeb.github.io/archive/assets/covers/2026-12-06-mac-claude-codex-terminal-setup.webp"
 title: "맥에서 Claude Code·Codex 돌릴 때 터미널 세팅 — 2026년 12월 정리"
 archive_category: agent-workflows
 date: 2026-12-06

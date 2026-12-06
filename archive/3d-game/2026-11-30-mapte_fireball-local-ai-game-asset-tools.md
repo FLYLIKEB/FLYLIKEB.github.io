@@ -1,4 +1,5 @@
 ---
+image: "https://flylikeb.github.io/archive/assets/covers/2026-11-30-mapte_fireball-local-ai-game-asset-tools.webp"
 title: "1인 게임 개발용 로컬 AI 게임 소재 생성 툴 6선 — 캐릭터 4·8방향 애니메이션부터 타일·이펙트까지"
 archive_category: 3d-game
 date: 2026-11-30

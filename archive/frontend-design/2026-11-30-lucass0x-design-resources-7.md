@@ -1,4 +1,5 @@
 ---
+image: "https://flylikeb.github.io/archive/assets/covers/2026-11-30-lucass0x-design-resources-7.webp"
 title: "무료 웹·모바일 UI 디자인 & 애니메이션 리소스 7선"
 archive_category: frontend-design
 date: 2026-11-30

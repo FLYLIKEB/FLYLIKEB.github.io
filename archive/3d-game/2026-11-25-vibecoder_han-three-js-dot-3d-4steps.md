@@ -1,4 +1,5 @@
 ---
+image: "https://flylikeb.github.io/archive/assets/covers/2026-11-25-vibecoder_han-three-js-dot-3d-4steps.webp"
 title: "「3D를 도트처럼 보이게 만드는 법」 — Three.js 4단계 (@vibecoder_han)"
 archive_category: 3d-game
 date: 2026-11-25

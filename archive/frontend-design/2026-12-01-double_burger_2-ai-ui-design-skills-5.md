@@ -1,4 +1,5 @@
 ---
+image: "https://flylikeb.github.io/archive/assets/covers/2026-12-01-double_burger_2-ai-ui-design-skills-5.webp"
 title: "AI 티 빼고 디자이너 수준 UI — 무료 오픈소스 Skill 5선"
 archive_category: frontend-design
 date: 2026-12-01

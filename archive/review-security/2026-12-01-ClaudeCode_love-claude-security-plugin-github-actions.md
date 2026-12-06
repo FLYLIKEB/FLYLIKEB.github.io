@@ -1,4 +1,5 @@
 ---
+image: "https://flylikeb.github.io/archive/assets/covers/2026-12-01-ClaudeCode_love-claude-security-plugin-github-actions.webp"
 title: "PR마다 취약점을 찾아 검증하고, 위험하면 머지를 멈춘다 — Claude Security 플러그인의 GitHub Actions 지원"
 archive_category: review-security
 date: 2026-12-01

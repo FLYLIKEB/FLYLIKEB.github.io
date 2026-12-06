@@ -1,4 +1,5 @@
 ---
+image: "https://flylikeb.github.io/archive/assets/covers/2026-12-01-nemuina__zzZ-lowpoly-production-process.webp"
 title: "복잡한 소품은 사진을 뷰포트에 깔고 그 위에 로우폴리를 얹는다 — 化け猫零々의 로우폴리 제작 과정"
 archive_category: 3d-game
 date: 2026-12-01

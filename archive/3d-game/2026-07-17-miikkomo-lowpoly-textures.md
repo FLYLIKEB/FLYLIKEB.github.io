@@ -1,4 +1,5 @@
 ---
+image: "https://flylikeb.github.io/archive/assets/covers/2026-07-17-miikkomo-lowpoly-textures.webp"
 title: "미꼬모의 저화질 로우폴리 텍스처 실험"
 archive_category: 3d-game
 date: 2026-07-17

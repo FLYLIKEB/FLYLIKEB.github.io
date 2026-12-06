@@ -1,4 +1,5 @@
 ---
+image: "https://flylikeb.github.io/archive/assets/covers/2026-12-03-aibrary_ai-mobile-agent-testers.webp"
 title: "「앱 출시 전 AI 20명이 폰 20대로 테스트」 — 무료 오픈소스 mobile-agent-testers (Claude Code 에이전트 · MIT)"
 archive_category: qa-release
 date: 2026-12-03

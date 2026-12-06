@@ -1,4 +1,5 @@
 ---
+image: "https://flylikeb.github.io/archive/assets/covers/2026-11-25-tyay2015-cursor-lauren-ai-coding-guardrails.webp"
 title: "Cursor 엔지니어 Lauren의 AI 코딩 가드레일 실전 회고"
 archive_category: review-security
 date: 2026-11-25

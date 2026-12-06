@@ -1,4 +1,5 @@
 ---
+image: "https://flylikeb.github.io/archive/assets/covers/2026-12-02-s21walker-claude-bughunter-681-reports.webp"
 title: "「보안 점검해줘」가 원론만 늘어놓는 이유 — 공개 버그바운티 리포트 681건을 스킬로 박은 Claude-BugHunter"
 archive_category: review-security
 date: 2026-12-02

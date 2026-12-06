@@ -1,4 +1,5 @@
 ---
+image: "https://flylikeb.github.io/archive/assets/covers/2026-11-29-leehyoyoul-page-source-check-skill.webp"
 title: "'page-source-check' 스킬 — AI로 만든 홈페이지 페이지 소스에 남은 개인정보·비밀키 점검"
 archive_category: qa-release
 date: 2026-11-29

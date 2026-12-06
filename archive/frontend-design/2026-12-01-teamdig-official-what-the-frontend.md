@@ -1,4 +1,5 @@
 ---
+image: "https://flylikeb.github.io/archive/assets/covers/2026-12-01-teamdig-official-what-the-frontend.webp"
 title: "What the Frontend? — 웹사이트를 효과·기술·라이브러리로 뜯어 놓은 갤러리"
 archive_category: frontend-design
 date: 2026-12-01
