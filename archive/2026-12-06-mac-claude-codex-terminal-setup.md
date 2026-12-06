@@ -226,7 +226,7 @@ command = /opt/homebrew/bin/tmux new-session -A -s main
 - @trondhindenes, 12/5 — Ghostty+oh-my-zsh+starship+z/thefuck+karabiner https://x.com/trondhindenes/status/2128887783599309040
 - @KalinJunYAI, 12/4 — "ghostty + oh-my-zsh + raycast" https://x.com/KalinJunYAI/status/2128812014902677885
 - @elliehuxtable, 11/30 — zsh+starship+자동완성+syntax highlight+Atuin https://x.com/elliehuxtable/status/2127299245023920492
-- `@_TK_YM_`, 12/4 — statusline에 원화 금액 https://x.com/_TK_YM_/status/2128778861458415924
+- `@_TK_YM_`, 12/4 — statusline에 원화 금액 https://x.com/\_TK\_YM\_/status/2128778861458415924
 - @qualiteg_hq, 11/16 — statusline에 컨텍스트·5시간/주간 잔량 https://x.com/qualiteg_hq/status/2122092267490226425
 - @kvndotgg, 12/6 — wrkpanel 제약(Node 22.13+, tmux 3.2+, macOS 전용, Claude Code 내부 의존) https://x.com/kvndotgg/status/2129444249666290079
 
