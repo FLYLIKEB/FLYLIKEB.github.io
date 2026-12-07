@@ -26,16 +26,17 @@ li a {font-size:1.22rem; font-weight:bold}
 li p {margin:.3rem 0 0}
 aside {font-size:.875rem; margin:1rem 0}
 </style></head><body><main>
-<header><h1>아카이브</h1><p>공유받은 링크와 자료를 주제별로 정리해 둔 곳입니다. 6개 폴더, 50편.</p></header>
+<header><h1>아카이브</h1><p>공유받은 링크와 자료를 주제별로 정리해 둔 곳입니다. 6개 폴더, 51편.</p></header>
 <nav aria-label="주제별 폴더">
-<a href="#agent-workflows">에이전트 워크플로 · 터미널 · 메모리 <small>8</small></a>
+<a href="#agent-workflows">에이전트 워크플로 · 터미널 · 메모리 <small>9</small></a>
 <a href="#review-security">코드 리뷰 · 보안 · 가드레일 <small>6</small></a>
 <a href="#qa-release">QA · 테스트 · 앱 출시 <small>3</small></a>
 <a href="#frontend-design">프론트 · 디자인 <small>6</small></a>
 <a href="#3d-game">3D · 게임 <small>4</small></a>
 <a href="#devops-infra">DevOps · CI/CD · 서버 <small>23</small></a>
 </nav>
-<section id="agent-workflows"><h2>에이전트 워크플로 · 터미널 · 메모리 <small>8편</small></h2><p>AI 에이전트를 실제로 굴리는 법 — 스킬·플러그인 생태계, 터미널·병렬 실행 세팅, 사내 코드·메신저 온보딩, 장기 기억 설계.</p><ul>
+<section id="agent-workflows"><h2>에이전트 워크플로 · 터미널 · 메모리 <small>9편</small></h2><p>AI 에이전트를 실제로 굴리는 법 — 스킬·플러그인 생태계, 터미널·병렬 실행 세팅, 사내 코드·메신저 온보딩, 장기 기억 설계.</p><ul>
+<li><time>12.08</time><div><a href="agent-workflows/2026-12-08-daily-trending-tools.html">잘라 만들고 · 진짜 브라우저로 확인하고 · 코드베이스를 그려 읽는 세 가지 — AutoClip · Chrome DevTools MCP · Archify (2026-12-08)</a><p>롱폼을 세로 클립으로 자동 컷하는 AutoClip(로컬 우선, MCP·스킬 내장), 에이전트가 실제 Chrome을 열어 콘솔·네트워크·성능을 보게 하는 공식 chrome-devtools-mcp, 코드베이스를 인터랙티브 다이어그램과 의존성 진단으로 바꾸는 Archify — 2026-12-08 기준 저장소·라이선스·스타·설치 명령·주의점.</p></div></li>
 <li><time>12.08</time><div><a href="agent-workflows/2026-12-08-lydia-hallie-claude-code-workflow.html">클로드 코드 최신 운용법 — 리디아 할리(Anthropic)의 CLAUDE.md 다이어트·자동 모드·훅·프로젝트 (2026-12-08 검증)</a><p>앤트로픽 클로드 코드 팀 리디아 할리의 강연(AI Engineer CODE 2026)을 요약한 유튜브 영상을 원본 대본과 공식 문서로 교차 검증했다. CLAUDE.md 다이어트(/doctor prompt-audit), 자동 모드의 14% vs 89% 실험과 거부 규칙, 샌드박스·클라우드 세션, 훅 exit code 2 규칙, CI·새 세션 리뷰, 프로젝트 코디네이터-스레드 구조와 모델 분리까지 — 고정 댓글의 공개 노션 가이드에 있는 복붙용 JSON·프롬프트 전문과 자동 자막 오역 정정표를 함께 정리했다.</p></div></li>
 <li><time>12.07</time><div><a href="agent-workflows/2026-12-07-agent-native-video-3d-ui-tools.html">영상·3D·UI를 에이전트 손에 쥐여주는 세 가지 — fframes · Forma · OpenUI (2026-12-07)</a><p>코드로 영상(fframes)·3D 모델(Forma)·UI(OpenUI)를 에이전트가 직접 만들고 스스로 검사하게 하는 2026-12-07 급상승 도구 3종 — 저장소·라이선스·설치 명령·주의점.</p></div></li>
 <li><time>12.07</time><div><a href="agent-workflows/2026-12-07-ai-persistent-memory-worklog-agents-md.html">AI가 지난 대화를 전부 기억하게 만드는 법 — 업무일지 + AGENTS.md 로컬 세션 메모리</a><p>일반 채팅 메모리·대화 검색의 한계(요약 손실, 매 턴 컨텍스트 점유, 서버 API 조회 범위)를 정리하고, Claude Code·Codex·Antigravity가 대화를 로컬 파일로 쌓는 구조 위에 &#x27;날짜별 업무일지 → 원본 세션&#x27; 2단 색인과 AGENTS.md 시작 지침을 얹는 허드 AI의 방법을, 영상 고정 댓글의 세팅 프롬프트 원문과 다른 시청자의 RAG 파이프라인 댓글·답글까지 함께 정리했다.</p></div></li>
