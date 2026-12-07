@@ -26,17 +26,18 @@ li a {font-size:1.22rem; font-weight:bold}
 li p {margin:.3rem 0 0}
 aside {font-size:.875rem; margin:1rem 0}
 </style></head><body><main>
-<header><h1>아카이브</h1><p>공유받은 링크와 자료를 주제별로 정리해 둔 곳입니다. 6개 폴더, 47편.</p></header>
+<header><h1>아카이브</h1><p>공유받은 링크와 자료를 주제별로 정리해 둔 곳입니다. 6개 폴더, 48편.</p></header>
 <nav aria-label="주제별 폴더">
-<a href="#agent-workflows">에이전트 워크플로 · 터미널 · 메모리 <small>5</small></a>
+<a href="#agent-workflows">에이전트 워크플로 · 터미널 · 메모리 <small>6</small></a>
 <a href="#review-security">코드 리뷰 · 보안 · 가드레일 <small>6</small></a>
 <a href="#qa-release">QA · 테스트 · 앱 출시 <small>3</small></a>
 <a href="#frontend-design">프론트 · 디자인 <small>6</small></a>
 <a href="#3d-game">3D · 게임 <small>4</small></a>
 <a href="#devops-infra">DevOps · CI/CD · 서버 <small>23</small></a>
 </nav>
-<section id="agent-workflows"><h2>에이전트 워크플로 · 터미널 · 메모리 <small>5편</small></h2><p>AI 에이전트를 실제로 굴리는 법 — 스킬·플러그인 생태계, 터미널·병렬 실행 세팅, 사내 코드·메신저 온보딩, 장기 기억 설계.</p><ul>
+<section id="agent-workflows"><h2>에이전트 워크플로 · 터미널 · 메모리 <small>6편</small></h2><p>AI 에이전트를 실제로 굴리는 법 — 스킬·플러그인 생태계, 터미널·병렬 실행 세팅, 사내 코드·메신저 온보딩, 장기 기억 설계.</p><ul>
 <li><time>12.07</time><div><a href="agent-workflows/2026-12-07-agent-native-video-3d-ui-tools.html">영상·3D·UI를 에이전트 손에 쥐여주는 세 가지 — fframes · Forma · OpenUI (2026-12-07)</a><p>코드로 영상(fframes)·3D 모델(Forma)·UI(OpenUI)를 에이전트가 직접 만들고 스스로 검사하게 하는 2026-12-07 급상승 도구 3종 — 저장소·라이선스·설치 명령·주의점.</p></div></li>
+<li><time>12.07</time><div><a href="agent-workflows/2026-12-07-reverse-prompting-interview-me.html">리버스 프롬프팅 — 내가 설명하는 대신 AI가 먼저 묻게 만드는 법 (interview-me · grill-me · Spec Kit clarify, 2026-12-07)</a><p>AI가 결과물을 쓰기 전에 나를 인터뷰하게 만드는 &#x27;리버스 프롬프팅&#x27;의 정의·학계 근거·패턴 5가지와, Addy Osmani의 interview-me·Matt Pocock의 grill-me·Sorbh의 interview-me·GitHub Spec Kit clarify의 실제 설치 명령·동작 방식·정지 규칙·주의점.</p></div></li>
 <li><time>12.06</time><div><a href="agent-workflows/2026-12-06-claude-codex-skills-and-omc-review.html">Claude Code·Codex 인기 스킬·플러그인과 OMC 여론 — 2026년 12월 정리</a><p>2026년 12월 기준 Claude Code·Codex 인기 스킬·플러그인과 OMC·OMX 여론 정리.</p></div></li>
 <li><time>12.06</time><div><a href="agent-workflows/2026-12-06-mac-claude-codex-terminal-setup.html">맥에서 Claude Code·Codex 돌릴 때 터미널 세팅 — 2026년 12월 정리</a><p>맥에서 Claude Code·Codex를 돌릴 때 터미널·병렬 실행·알림·한글 입력 세팅.</p></div></li>
 <li><time>12.05</time><div><a href="agent-workflows/2026-12-05-company-code-messenger-onboarding-tools.html">새 회사 첫 주에 사내 코드·메신저를 한 번에 파악하는 도구 29선 — Git 아키텍처 맵부터 Slack·ClickUp 히스토리, 사내 지식 통합까지 (실무 위험 표시)</a><p>새 회사 첫 주에 사내 코드·메신저·지식을 한 번에 훑는 도구 29선, 실무 위험 표시 포함.</p></div></li>
