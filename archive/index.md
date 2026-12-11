@@ -26,16 +26,17 @@ li a {font-size:1.22rem; font-weight:bold}
 li p {margin:.3rem 0 0}
 aside {font-size:.875rem; margin:1rem 0}
 </style></head><body><main>
-<header><h1>아카이브</h1><p>공유받은 링크와 자료를 주제별로 정리해 둔 곳입니다. 6개 폴더, 54편.</p></header>
+<header><h1>아카이브</h1><p>공유받은 링크와 자료를 주제별로 정리해 둔 곳입니다. 6개 폴더, 55편.</p></header>
 <nav aria-label="주제별 폴더">
-<a href="#agent-workflows">에이전트 워크플로 · 터미널 · 메모리 <small>12</small></a>
+<a href="#agent-workflows">에이전트 워크플로 · 터미널 · 메모리 <small>13</small></a>
 <a href="#review-security">코드 리뷰 · 보안 · 가드레일 <small>6</small></a>
 <a href="#qa-release">QA · 테스트 · 앱 출시 <small>3</small></a>
 <a href="#frontend-design">프론트 · 디자인 <small>6</small></a>
 <a href="#3d-game">3D · 게임 <small>4</small></a>
 <a href="#devops-infra">DevOps · CI/CD · 서버 <small>23</small></a>
 </nav>
-<section id="agent-workflows"><h2>에이전트 워크플로 · 터미널 · 메모리 <small>12편</small></h2><p>AI 에이전트를 실제로 굴리는 법 — 스킬·플러그인 생태계, 터미널·병렬 실행 세팅, 사내 코드·메신저 온보딩, 장기 기억 설계.</p><ul>
+<section id="agent-workflows"><h2>에이전트 워크플로 · 터미널 · 메모리 <small>13편</small></h2><p>AI 에이전트를 실제로 굴리는 법 — 스킬·플러그인 생태계, 터미널·병렬 실행 세팅, 사내 코드·메신저 온보딩, 장기 기억 설계.</p><ul>
+<li><time>12.12</time><div><a href="agent-workflows/2026-12-12-daily-trending-tools.html">덜 쓰게 하고 · 의심하게 하고 · 진짜 파일로 넘기는 세 가지 — Ponytail · Cloudflare security-audit · GenOffice (2026-12-12)</a><p>에이전트가 쓸데없는 코드를 안 쓰게 만드는 스킬 Ponytail(MIT, 스타 20.9만·오늘 +645·v5.3.3), 코드베이스를 보안 감사하고 발견을 두 번째 에이전트가 검증하는 Cloudflare security-audit-skill(MIT, 스타 8.5만·오늘 +453·감사 1회 약 $19), Word·Excel·PowerPoint 실파일을 로컬에서 읽고 고치게 하는 GenOffice(Apache-2.0, 스타 1.45만·TS 트렌딩 4위·v0.14.625) — 2026-12-12 기준 저장소·라이선스·스타·설치·주의점.</p></div></li>
 <li><time>12.11</time><div><a href="agent-workflows/2026-12-11-daily-trending-tools.html">동시성 버그를 심어 확인하고 · 저장소마다 기억을 붙이고 · 브라우저 게임을 10개 스킬로 짓는 세 가지 — tear · Hindsight · threejs-game-skills (2026-12-11)</a><p>OpenCode를 올려 둔 Anomaly 조직이 2026-12-10 공개한 결정론적 시뮬레이션·모델 기반 테스트 도구 tear(MIT, 스타 675·v0.3.1, 에이전트 스킬 내장), git 히스토리와 지난 세션에서 저장소별 기억을 만들어 코딩 에이전트에 주입하는 Hindsight(MIT, 스타 6.96만·오늘 +2,236), Three.js 게임을 10개 스킬로 나눠 만들고 검사하는 threejs-game-skills(MIT, 스타 3,633) — 2026-12-11 기준 저장소·라이선스·스타·설치·주의점.</p></div></li>
 <li><time>12.10</time><div><a href="agent-workflows/2026-12-10-daily-trending-tools.html">도구 출력을 창 밖으로 빼고 · 브랜드 디자인을 파일 하나로 읽히고 · 영상 편집을 41개 도구로 넘기는 세 가지 — Context Mode · awesome-design-md · ffmpeg-skill (2026-12-10)</a><p>도구 출력을 로컬 SQLite에 쌓고 필요한 조각만 돌려주는 Context Mode 플러그인(ELv2, 11개 에이전트), 브랜드 134곳의 디자인 시스템을 DESIGN.md로 뽑아 둔 awesome-design-md(MIT), 로컬 FFmpeg 41개 도구로 컷·자막·9:16·라우드니스·플랫폼 내보내기까지 하는 ffmpeg-skill(MIT) — 2026-12-10 기준 저장소·라이선스·스타·설치·주의점.</p></div></li>
 <li><time>12.09</time><div><a href="agent-workflows/2026-12-09-daily-trending-tools.html">여러 에이전트를 한 창에서 몰고 · 맥에서 모델을 직접 돌리고 · 커뮤니티 반응을 30일치로 훑는 세 가지 — Orca · oMLX · last30days (2026-12-09)</a><p>Claude Code·Codex를 worktree마다 병렬로 굴리고 폰에서 승인까지 하는 오픈소스 에이전트 IDE Orca(MIT), 애플 실리콘에서 continuous batching과 RAM+SSD 2단 KV 캐시로 로컬 모델을 메뉴 막대에서 굴리는 oMLX(Apache-2.0), Reddit·X·유튜브·틱톡 등 15개 이상 소스를 30일 창으로 모아 반응 순으로 정리하는 last30days 스킬(MIT) — 저장소·라이선스·스타·설치 명령·주의점.</p></div></li>
