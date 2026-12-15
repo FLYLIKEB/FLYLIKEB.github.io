@@ -26,16 +26,17 @@ li a {font-size:1.22rem; font-weight:bold}
 li p {margin:.3rem 0 0}
 aside {font-size:.875rem; margin:1rem 0}
 </style></head><body><main>
-<header><h1>아카이브</h1><p>공유받은 링크와 자료를 주제별로 정리해 둔 곳입니다. 6개 폴더, 59편.</p></header>
+<header><h1>아카이브</h1><p>공유받은 링크와 자료를 주제별로 정리해 둔 곳입니다. 6개 폴더, 60편.</p></header>
 <nav aria-label="주제별 폴더">
-<a href="#agent-workflows">에이전트 워크플로 · 터미널 · 메모리 <small>17</small></a>
+<a href="#agent-workflows">에이전트 워크플로 · 터미널 · 메모리 <small>18</small></a>
 <a href="#review-security">코드 리뷰 · 보안 · 가드레일 <small>6</small></a>
 <a href="#qa-release">QA · 테스트 · 앱 출시 <small>3</small></a>
 <a href="#frontend-design">프론트 · 디자인 <small>6</small></a>
 <a href="#3d-game">3D · 게임 <small>4</small></a>
 <a href="#devops-infra">DevOps · CI/CD · 서버 <small>23</small></a>
 </nav>
-<section id="agent-workflows"><h2>에이전트 워크플로 · 터미널 · 메모리 <small>17편</small></h2><p>AI 에이전트를 실제로 굴리는 법 — 스킬·플러그인 생태계, 터미널·병렬 실행 세팅, 사내 코드·메신저 온보딩, 장기 기억 설계.</p><ul>
+<section id="agent-workflows"><h2>에이전트 워크플로 · 터미널 · 메모리 <small>18편</small></h2><p>AI 에이전트를 실제로 굴리는 법 — 스킬·플러그인 생태계, 터미널·병렬 실행 세팅, 사내 코드·메신저 온보딩, 장기 기억 설계.</p><ul>
+<li><time>12.16</time><div><a href="agent-workflows/2026-12-16-daily-trending-tools.html">문서는 스킬로 굽고 · 공격은 승인 위에서 돌고 · 마인크래프트는 러스트로 다시 짓는 세 가지 — Skill Seekers · Decepticon · Horizon (2026-12-16)</a><p>공식 문서·GitHub 저장소·PDF·영상·위키 export를 에이전트가 쓰는 스킬 폴더로 구워 주는 Skill Seekers(MIT, 스타 15,509, PyPI 3.11.0·Python 3.10+, 23개 패키지 타깃·MCP 서버·SQLite 색인 — README 상단 새 기능은 아직 미릴리스 development 브랜치, 기본 보강 수준이 내 모델을 호출), 승인된 대상과 RoE를 먼저 받고 16개 전문 에이전트가 리콘→익스플로잇→권한상승→측면이동→C2를 Kali 샌드박스에서 도는 레드팀 에이전트 Decepticon(Apache-2.0, 스타 15,923, 오늘 전체·Python 트렌딩 1위 +1,689, 자체 포크 XBOW 벤치 102/104 — research 텔레메트리는 추론·명령 원문까지 전송, Rust 포팅·데스크톱 앱 미완), Minecraft Java 26.3을 처음부터 Rust·wgpu로 다시 구현해 기존 월드·바닐라 서버를 그대로 여는 Horizon(LGPL-3.0-or-later, 스타 13,930, 오늘 Rust 트렌딩 1위 +1,215, 정품 Java Edition 26.3 필요 — 이슈 1,526건·Linux ARM 미지원, 벤치 방법과 한계를 문서로 공개) — 2026-12-16 08:2x KST에 저장소·라이선스·스타·릴리스·설치·주의점을 직접 확인.</p></div></li>
 <li><time>12.15</time><div><a href="agent-workflows/2026-12-15-daily-trending-tools.html">요금은 세션에서 배워 깎고 · 3D는 95개 규칙으로 짓고 · 채널은 유지율 숫자로 읽는 세 가지 — TokenEconomizer · blender-skills · youtube-agent-skill (2026-12-15)</a><p>세션을 거듭할수록 저장소에 맞는 규칙·도구·루프를 학습해 코딩 에이전트 요금을 깎는 Microsoft Research·UC Berkeley의 플러그인 TokenEconomizer(MIT, 스타 9,152, arXiv 기준 평균 비용 -18.4~-30.9%·30개 조합 전부 절감·Pass@1은 5개 중 4개 상승, v0.1.0 — 마지막 커밋 12-01), 블렌더 안에서 95개 규칙으로 에셋을 짓게 하는 스킬 팩 blender-skills(MIT, 스타 7,792, 오늘 TS 트렌딩 +317, 레퍼런스 175 — BlenderMCP 브리지 필수, 켜 둔 블렌더에서 임의 파이썬 실행), 유튜브 스튜디오 유지율 CSV와 자막을 숫자로 읽어 고칠 곳 하나를 남기는 Claude 스킬 11종 youtube-agent-skill(MIT, 스타 10,078·포크 2,679, 오늘 Python 트렌딩 +179 — 9월 16일 커밋 하나 이후 업데이트 없음, 훅·제목 휴리스틱은 영어 기준) — 2026-12-15 08:2x KST에 저장소·라이선스·스타·릴리스·설치·주의점을 직접 확인.</p></div></li>
 <li><time>12.14</time><div><a href="agent-workflows/2026-12-14-daily-trending-tools.html">쇼츠는 코드로 굽고 · 웹은 내 기계에서 찾고 · 모델은 내 하드웨어에 맞춰 고르는 세 가지 — claude-animated-shorts · wigolo · llmfit (2026-12-14)</a><p>2D 캐릭터를 3D 세계에 세워 55~70초 세로 애니 쇼츠를 three.js + Remotion으로 내 PC에서 굽는 무료 Claude 스킬 claude-animated-shorts(MIT, 스타 6,939·포크 1,364, 참조 20편에서 측정한 스타일 바이블·완성작 전체 소스 포함 — 다만 11-01 이후 커밋 없음), 검색·수집·크롤을 내 기기에서 돌려 MCP로 에이전트에 붙이는 wigolo(AGPL-3.0, 스타 5,618, 퍼블릭 베타 v0.3.6, 키 없이 9개 도구·디스크 1.5GB), 내 CPU·GPU·통합 메모리를 읽고 돌아갈 로컬 모델을 순위로 보여 주는 llmfit(MIT, 스타 4.0만·Rust 트렌딩 1위 +193·v1.1.24) — 2026-12-14 기준 저장소·라이선스·스타·릴리스·설치·주의점.</p></div></li>
 <li><time>12.13</time><div><a href="agent-workflows/2026-12-13-daily-trending-tools.html">영상은 로컬에서 자르고 · 공격은 자동화되고 · 픽셀은 엔진이 칠하는 세 가지 — Concat · ARTEX · pixelcore (2026-12-13)</a><p>CapCut을 대체하는 오픈소스 편집기 Concat(AGPL-3.0, 스타 2.68만, Rust 트렌딩 6위 +267, 앱 안에 MCP 서버·JSON-RPC API 내장, 자막·목소리·배경 제거가 전부 로컬), LLM 에이전트가 실제 도구로 모의해킹을 수행하는 ARTEX(AGPL-3.0, 스타 3.91만, 오늘 전체 4위 +1,068 — FBI가 악용을 경고하고 원 개발자가 저장소를 내린 그 도구의 커뮤니티 계속판과 주의점), 픽셀아트 게임·루프·캐릭터를 WebGL2 엔진이 빛까지 계산해 그리는 에이전트 스킬 pixelcore(MIT, 스타 2,692, v0.2.0) — 2026-12-13 기준 저장소·라이선스·스타·릴리스·설치·주의점.</p></div></li>
