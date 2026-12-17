@@ -110,7 +110,7 @@ agy plugin install https://github.com/google-gemini/gemini-skills
 - **"모른다"는 실패 유형을 정면으로 겨눈다.** 코딩 에이전트는 학습 시점의 SDK로 코드를 쓰기 쉽다. `gemini-api-dev`의 `SKILL.md`는 현재 모델·SDK 버전·`v1beta` 함정·폐기 SDK를 첫 화면에 표로 박아 두고, `references/migration.md`에 옛 `google-generativeai`/`generate_content`에서 Interactions API로 넘어가는 체크리스트와 diff가 있다. 새 프로젝트든 오래된 코드 마이그레이션이든 바로 걸리게 된다.
 - **Claude Code·Codex·Cursor·Antigravity를 모두 커버한다.** 플러그인 매니페스트와 `npx skills add`·`ctx7`·`agy` 설치 경로를 다 갖췄다. Claude Code나 Codex에서 Gemini API를 부르는 스크립트를 쓸 때 "이 모델 이름이 아직 있나?"를 묻지 않아도 되게 만드는 쪽이다.
 - **Gemini를 안 써도 참고가 된다.** "SDK 메인테이너가 자기 API를 에이전트 스킬로 내보내는 방식"의 공식 본보기다. 앞서 정리한 리버스 프롬프팅(12-07)·claude-code-best-practice(12-17)·스킬 모음 저장소(12-06·12-07)와 같은 줄에 놓고 내 라이브러리·사내 API용 스킬을 만들 때 템플릿으로 볼 수 있다.
-- **스킬 6종 중 3종(`gemini-embeddings-rag`, `gemini-live-api-dev`, `gemini-omni-flash-api`)이 문서만이 아니라 `references/`·`scripts/`를 같이 갖는다.** 단순 규칙 나열이 아니라 실행 가능한 세부 자료를 동반한다(직접 확인: `skills/` 아래 각 폴더 내용).
+- **스킬 6종 중 4종이 참조 문서나 스크립트를 동반한다**(직접 확인: `skills/` 아래 각 폴더 내용). `gemini-api-dev`·`gemini-embeddings-rag`·`gemini-live-api-dev`는 `references/`를, `gemini-omni-flash-api`는 `scripts/`를 갖고, `gemini-api-cli`·`genie-4-live-world`는 `SKILL.md` 하나다. 단순 규칙 나열을 넘어 실행·조회에 쓸 세부 자료가 붙어 있다는 뜻이다.
 - **Genie 4·Omni Flash 스킬은 3D/영상 쪽에도 닿는다.** 실시간 인터랙티브 3D/영상 월드(`genie-4-live-world`), 영상 생성·편집(`gemini-omni-flash-api`)은 3D·게임·콘텐츠 실험을 하는 사람에게 지금 시점의 API 사용법을 알려 주는 드문 문서다.
 
 ### 2-5 주의점
