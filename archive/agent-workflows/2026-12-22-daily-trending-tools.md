@@ -390,7 +390,7 @@ npm install @microsoft/agent-governance-opencode
 
 | 하고 싶은 것 | 고를 것 | 첫 행동 |
 |---|---|---|
-| Three.js 3D 씬·브라우저 게임·랜딩 페이지를 에이전트와 만들고, 결과를 데모로 확인하고 싶다 | **MengTo/Skills** | `git clone --depth 1 https://github.com/MengTo/Skills.git` → `find agent-skills -name SKILL.md \| sort` → 원하는 스킬 폴더를 Claude Code 스킬 폴더·`CLAUDE.md`·Codex `AGENTS.md`에 연결 → `demo/index.html` 열어 보기 |
+| Three.js 3D 씬·브라우저 게임·랜딩 페이지를 에이전트와 만들고, 결과를 데모로 확인하고 싶다 | **MengTo/Skills** | `git clone --depth 1 https://github.com/MengTo/Skills.git` → `find agent-skills -name SKILL.md`로 목록 확인 → 원하는 스킬 폴더를 Claude Code 스킬 폴더·`CLAUDE.md`·Codex `AGENTS.md`에 연결 → `demo/index.html` 열어 보기 |
 | AI가 만든 듯한 디자인 기본값을 걷어내고 싶다 | **MengTo/Skills — `no-ai-design-slop`·`audit-ai-design-slop`** | 해당 `SKILL.md`를 읽고 `image-to-code`와 같이 쓰기 |
 | 게임 VFX·캐릭터 리그·픽셀 게임을 절차로 만들고 싶다 | **MengTo/Skills — `game-vfx`·`pixel-game`·`character-rig`** | Rain Hollow 3스킬부터(README `RAIN-HOLLOW.md`) → 외부 모델 의존 여부 확인 |
 | 격리된 타깃 머신에서 에이전트가 데스크톱·브라우저·터미널을 조종하게 하고, 승인·기록을 남기고 싶다 | **NVIDIA NOCA** | 빠른 시작: Docker/Colima·Multipass·cosign 확인 → `install.sh`(v0.0.1) → `noca gateway start` → 모델 라우트 → `noca vm create` → `noca sandbox create/link` → `noca task start` |
