@@ -65,7 +65,7 @@ tags: ["walidboulanouar", "freefall", "Skydive", "컴퓨터 사용", "computer u
 | 열린 이슈 / 열린 PR | **2,466** / 30 |
 | 라이선스 | **MIT** |
 | 기여자 수 | **12명** — 유지보수자 `walidboulanouar` 53커밋, 나머지 1~3커밋씩 |
-| 주 언어 / 저장소 크기 | Python(앱은 Swift·SwiftUI) · `size` 13,805 KB — 약 **13.5 MB** · 기본 브랜치 `main` |
+| 주 언어 / 저장소 크기 | Python·Swift·Rust (`languages` API 기준) · `size` 13,805 KB — 약 **13.5 MB** · 기본 브랜치 `main` |
 | 저장소 생성 | 2026-12-15 00:03 UTC (Skydive 공개 다음 날) |
 | 최근 커밋 / 최근 푸시 | **2026-12-23 22:10 UTC** `88520b2` "Release 0.3.1: version and release notes" / 2026-12-23 22:29 UTC |
 | 최근 커밋 (앞 5건) | 12-23 22:10 릴리스 0.3.1 · 12-23 10:53 안전: 힌디어를 라틴 문자로 쓴 위험 단어 · 12-23 08:39 Linux Wayland: 화면 공유 기억·모든 데스크톱에서 되는 정지 · 12-23 05:29 벤치마크: 시뮬레이터 실행에 스텁 모델 표시 · 12-23 03:30 보안: 숨은 비밀번호 관리자 목록을 `SECURITY.md`에 |
@@ -145,7 +145,7 @@ freefall mcp                  # 다른 에이전트에서 쓰는 로컬 MCP 서�
 | 열린 이슈 / 열린 PR | 17 / 12 |
 | 라이선스 | **Apache-2.0** |
 | 기여자 수 | **3명** (`ctate` 1,520커밋 · `lahfir` 2 · `Railly` 2) |
-| 주 언어 / 저장소 크기 | TypeScript(Node) · `size` 89,099 KB — 약 **87 MB** · 기본 브랜치 `main` |
+| 주 언어 / 저장소 크기 | TypeScript·C·Zig (`languages` API 기준) · `size` 89,099 KB — 약 **87 MB** · 기본 브랜치 `main` |
 | 저장소 생성 | 2026-05-15 16:55 UTC |
 | 최근 커밋 / 최근 푸시 | **2026-12-23 21:40 UTC** `7018bf6` "Update README opening (#843)" / 2026-12-23 21:42 UTC |
 | 최근 커밋 (앞 5건) | 12-23 21:40 README 첫 문단 갱신 · 12-23 21:25 `write`·`write_all` 카탈로그 케이스 · 12-23 21:25 `run-leaf`·`trace-leaf`로 외부 ABI 심볼 실행·추적 · 12-23 20:25 `--experimental=prove` 아래 증명 커버리지 보고·게이트 · 12-23 19:53 외부 ABI 리프 검증·증명 |
