@@ -236,7 +236,7 @@ npm install-scripts approve gl && npm rebuild gl
 
 ### 4-1 무엇인가
 
-- README 첫 줄: *"The open source AI research agent."* — **순정 Pi(`earendil-works/pi`, 12-23 글) 위에서 도는 리서치 CLI**로, researcher·verifier·reviewer·writer 4개 연구 에이전트가 붙어 있다. *"Feynman searches alphaXiv, Semantic Scholar, OpenAlex, arXiv, PubMed, Europe PMC, bioRxiv, medRxiv, Crossref, the web, and Hugging Face, and reads local PDFs and documents."*
+- README 첫 줄: *"The open source AI research agent."* — **순정 Pi(stock Pi, `earendil-works/pi`, 12-23 글) 위에서 도는 리서치 CLI**로, researcher·verifier·reviewer·writer 4개 연구 에이전트가 붙어 있다. *"Feynman searches alphaXiv, Semantic Scholar, OpenAlex, arXiv, PubMed, Europe PMC, bioRxiv, medRxiv, Crossref, the web, and Hugging Face, and reads local PDFs and documents."*
 - **10개 워크플로**(README 표 직접 확인): `/deepresearch <주제>`(병렬 리서처 + 인용 검증이 붙은 계획형 조사) · `/lit <주제·랩>`(문헌 검토: 합의·불일치·열린 질문) · `/review <논문·초안>`(심각도별 비평과 수정 계획) · `/audit <논문>`(논문 주장을 공개 코드와 대조) · `/replicate <논문>`(재현 계획, 환경을 고른 뒤에만 실행) · `/recipe <과제>`(데이터셋·코드가 붙은 ML 학습 레시피 순위) · `/compare <주제>`(출처 비교 행렬) · `/draft <주제>`(연구 결과로 논문 스타일 초안) · `/autoresearch <아이디어>`(벤치마크 대비 경계가 정해진 실험 루프) · `/summarize <출처>`(논문·저장소·PDF 요약).
 - **산출물**: 결과는 `outputs/`(초안은 `papers/`)에 저장되고, `/lit`·`/deepresearch`·`/recipe`는 **출처와 검증한 것을 적은 provenance 파일**도 함께 쓴다.
 - **출처·속도**: alphaXiv, Semantic Scholar, OpenAlex, arXiv, PubMed, Europe PMC, bioRxiv, medRxiv, Crossref, 웹, Hugging Face, 로컬 PDF·문서. 무료 `OPENALEX_API_KEY`·`SEMANTIC_SCHOLAR_API_KEY`를 넣으면 공용 레이트 리밋을 피한다. PubMed·Europe PMC의 전문(full-text) 발췌는 인라인 과학 용어와 문단 경계를 보존한다.
